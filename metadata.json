@@ -1,0 +1,6 @@
+{
+  "name": "Invisible Text & Blank Space Generator",
+  "description": "Create invisible text, empty blank characters for WhatsApp, Discord, Instagram, Free Fire nicknames, mirror text, reverse text, Unicode font converter, and text spacing tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
